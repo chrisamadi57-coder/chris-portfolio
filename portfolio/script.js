@@ -65,7 +65,10 @@
   function updateMeta(card, repo) {
     var metaEl = card.querySelector("[data-meta]");
     if (!metaEl) return;
-    fetch("https://api.github.com/repos/" + GITHUB_USER + "/" + repo)
+    // data-repo may be "repo" (under GITHUB_USER) or a full "owner/repo" slug
+    // for group projects hosted outside the account.
+    var slug = repo.indexOf("/") >= 0 ? repo : GITHUB_USER + "/" + repo;
+    fetch("https://api.github.com/repos/" + slug)
       .then(function (res) {
         if (!res.ok) throw new Error("GitHub API " + res.status);
         return res.json();
