@@ -10,9 +10,10 @@ terminal aesthetic, pink accent, centered column layout.
 |---|---------|-------|------|
 | 01 | [Saturo Digital Eye](https://github.com/chrisamadi57-coder/saturo-digital-eye) | TypeScript, React, Vite, Tailwind | [sixeyes-omega.vercel.app](https://sixeyes-omega.vercel.app) |
 | 02 | [Atelier Eyewear](https://github.com/chrisamadi57-coder/eyewear-try-on) | Next.js, TypeScript | [eyewear-try-on.vercel.app](https://eyewear-try-on.vercel.app) |
-| 03 | [Housing.ai](https://github.com/chrisamadi57-coder/housing.ai) | Python, full-stack | — |
-| 04 | [Simple Agent](https://github.com/chrisamadi57-coder/simple-agent) | Python, OpenAI SDK | — |
-| 05 | [Chess Game](https://github.com/chrisamadi57-coder/chess-game) | Python, JavaScript | [chess-game…vercel.app](https://chess-game-chrisamadi57-coder.vercel.app) |
+| 03 | [API Rate Limiter](https://github.com/abbuildsstack/04-api-rate-limiter) (group project) | Python, FastAPI, Redis | — |
+| 04 | [Housing.ai](https://github.com/chrisamadi57-coder/housing.ai) | Python, full-stack | — |
+| 05 | [Simple Agent](https://github.com/chrisamadi57-coder/simple-agent) | Python, OpenAI SDK | — |
+| 06 | [Chess Game](https://github.com/chrisamadi57-coder/chess-game) | Python, JavaScript | [chess-game…vercel.app](https://chess-game-chrisamadi57-coder.vercel.app) |
 
 ## Run locally
 
@@ -40,4 +41,5 @@ python3 -m http.server 8000
 - **Avatar:** loaded from the GitHub profile avatar
   (`avatars.githubusercontent.com/u/314267852`).
 - **New project?** Copy a `<article class="card">` block, set `data-repo`
-  to the repo name, and the live stats will pick it up automatically.
+  to the repo name (or `owner/repo` for a repo outside your account), and
+  the live stats will pick it up automatically.
