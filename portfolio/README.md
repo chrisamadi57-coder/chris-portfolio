@@ -38,9 +38,10 @@ python3 -m http.server 8000
 - **Contact links:** the "Hire me" buttons point to
   `https://github.com/chrisamadi57-coder` — swap in an email or booking
   link in `index.html` when ready.
-- **Avatar & favicon:** both use the GitHub profile avatar
-  (`avatars.githubusercontent.com/u/314267852`) — the favicon is linked in
-  `index.html` and updates automatically with the GitHub profile image.
+- **Avatar:** loaded from the GitHub profile avatar
+  (`avatars.githubusercontent.com/u/314267852`).
+- **Favicon:** a round-cropped copy of the profile image, saved locally as
+  `favicon.png` (with `apple-touch-icon.png` for home-screen installs).
 - **New project?** Copy a `<article class="card">` block, set `data-repo`
   to the repo name (or `owner/repo` for a repo outside your account), and
   the live stats will pick it up automatically.
