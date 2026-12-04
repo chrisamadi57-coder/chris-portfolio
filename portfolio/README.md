@@ -37,8 +37,9 @@ python3 -m http.server 8000
 
 - **Contact links:** the "Hire me" buttons point to
   `https://github.com/chrisamadi57-coder`, and the contact section links
-  LinkedIn (`linkedin.com/in/christian-amadi01`) — swap in an email or
-  booking link in `index.html` when ready.
+  email (`chrisamadi57@gmail.com`) and LinkedIn
+  (`linkedin.com/in/christian-amadi01`) — swap in a booking link in
+  `index.html` when ready.
 - **Avatar:** loaded from the GitHub profile avatar
   (`avatars.githubusercontent.com/u/314267852`).
 - **Favicon:** a round-cropped copy of the profile image, saved locally as
